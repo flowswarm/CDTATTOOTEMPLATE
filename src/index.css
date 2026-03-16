@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-refined: "Outfit", sans-serif;
+}
+
+@layer base {
+  html, body {
+    @apply bg-white text-black font-sans antialiased selection:bg-black selection:text-white;
+    overflow: hidden;
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 0px;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.text-refined {
+  font-family: var(--font-refined);
+  letter-spacing: -0.02em;
+}
+
+.text-heading {
+  font-family: var(--font-refined);
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+
